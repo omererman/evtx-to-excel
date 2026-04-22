@@ -1,0 +1,14 @@
+# Python environment
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data & Output (Sensitive)
+data/*.evtx
+*.xlsx
+*.csv
+
+# IDEs
+.vscode/
+.idea/
